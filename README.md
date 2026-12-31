@@ -49,3 +49,7 @@ Dentro de `v3-godot`:
 ## Créditos
 
 Fonte [VT323](https://fonts.google.com/specimen/VT323), de Peter Hull, sob a [SIL Open Font License](v3-godot/arte/OFL.txt).
+
+## Licença
+
+O jogo usa a [licença MIT](LICENSE): pode usar, modificar e distribuir, desde que mantenha o aviso de autoria. A fonte VT323 é a exceção e segue a licença dela, citada acima.
