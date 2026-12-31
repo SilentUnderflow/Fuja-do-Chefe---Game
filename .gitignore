@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Godot: cache recriado sozinho
+.godot/
+
+# Recorde de cada jogador
+recorde.json
+
+# Jogos exportados
+build/
+*.exe
+*.pck
